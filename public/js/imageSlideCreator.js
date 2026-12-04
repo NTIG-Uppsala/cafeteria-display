@@ -51,6 +51,9 @@ class ImageSlideCreator {
         const infoBackground = document.createElement("img")
         infoBackground.className = "productSlide productInfoBackground";
         infoBackground.setAttribute("src", "images/vibrant_dot.png")
+        infoBackground.style.height = "660px";
+        infoBackground.style.left = "450px";
+        infoBackground.style.bottom = "50px";
 
         const infoContainer = document.createElement("div");
         infoContainer.className = "carousel-caption d-none d-md-block productPrice";
@@ -58,10 +61,12 @@ class ImageSlideCreator {
         const productElement = document.createElement("p");
         productElement.className = "itemText";
         productElement.innerText = name;
+        productElement.style.fontSize = "75px";
 
         const priceElement = document.createElement("p");
         priceElement.className = "price";
         priceElement.innerText = price;
+        priceElement.style.fontSize = "130px";
 
         infoContainer.append(productElement);
         infoContainer.append(priceElement);
